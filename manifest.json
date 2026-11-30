@@ -1,6 +1,6 @@
 {
   "vendor": "Microchip",
-  "generated": "2026-11-16",
+  "generated": "2026-11-30",
   "index": "https://packs.download.microchip.com/index.idx",
   "sources": [
     {
@@ -261,10 +261,10 @@
     },
     {
       "name": "Microchip.SAMD10_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMD10_DFP.2.7.81.atpack",
-      "version": "2.7.81",
+      "url": "https://packs.download.microchip.com/Microchip.SAMD10_DFP.2.8.213.atpack",
+      "version": "2.8.213",
       "license": "Apache-2.0",
-      "license_file": null,
+      "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 7
     },
     {
@@ -285,8 +285,8 @@
     },
     {
       "name": "Microchip.SAMD21_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMD21_DFP.3.8.270.atpack",
-      "version": "3.8.270",
+      "url": "https://packs.download.microchip.com/Microchip.SAMD21_DFP.3.9.287.atpack",
+      "version": "3.9.287",
       "license": "Apache-2.0",
       "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 34
@@ -301,10 +301,10 @@
     },
     {
       "name": "Microchip.SAMDA1_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMDA1_DFP.2.8.196.atpack",
-      "version": "2.8.196",
+      "url": "https://packs.download.microchip.com/Microchip.SAMDA1_DFP.2.9.208.atpack",
+      "version": "2.9.208",
       "license": "Apache-2.0",
-      "license_file": "PIC32CX-BZ6_DFP-LICENSE.txt",
+      "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 9
     },
     {
@@ -397,18 +397,18 @@
     },
     {
       "name": "Microchip.SAMR21_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMR21_DFP.2.1.155.atpack",
-      "version": "2.1.155",
+      "url": "https://packs.download.microchip.com/Microchip.SAMR21_DFP.2.2.179.atpack",
+      "version": "2.2.179",
       "license": "Apache-2.0",
-      "license_file": null,
+      "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 7
     },
     {
       "name": "Microchip.SAMR30_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMR30_DFP.2.0.47.atpack",
-      "version": "2.0.47",
+      "url": "https://packs.download.microchip.com/Microchip.SAMR30_DFP.2.1.201.atpack",
+      "version": "2.1.201",
       "license": "Apache-2.0",
-      "license_file": null,
+      "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 2
     },
     {
@@ -469,8 +469,8 @@
     },
     {
       "name": "Microchip.SAMV71_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMV71_DFP.4.13.257.atpack",
-      "version": "4.13.257",
+      "url": "https://packs.download.microchip.com/Microchip.SAMV71_DFP.4.14.274.atpack",
+      "version": "4.14.274",
       "license": "Apache-2.0",
       "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 9
@@ -2567,49 +2567,49 @@
       "path": "SAMD10/ATSAMD10C13A.svd",
       "device": "ATSAMD10C13A",
       "family": "SAMD10",
-      "source": "Microchip.SAMD10_DFP.2.7.81",
+      "source": "Microchip.SAMD10_DFP.2.8.213",
       "provenance": "pristine"
     },
     {
       "path": "SAMD10/ATSAMD10C14A.svd",
       "device": "ATSAMD10C14A",
       "family": "SAMD10",
-      "source": "Microchip.SAMD10_DFP.2.7.81",
+      "source": "Microchip.SAMD10_DFP.2.8.213",
       "provenance": "pristine"
     },
     {
       "path": "SAMD10/ATSAMD10D13AM.svd",
       "device": "ATSAMD10D13AM",
       "family": "SAMD10",
-      "source": "Microchip.SAMD10_DFP.2.7.81",
+      "source": "Microchip.SAMD10_DFP.2.8.213",
       "provenance": "pristine"
     },
     {
       "path": "SAMD10/ATSAMD10D13AS.svd",
       "device": "ATSAMD10D13AS",
       "family": "SAMD10",
-      "source": "Microchip.SAMD10_DFP.2.7.81",
+      "source": "Microchip.SAMD10_DFP.2.8.213",
       "provenance": "pristine"
     },
     {
       "path": "SAMD10/ATSAMD10D14AM.svd",
       "device": "ATSAMD10D14AM",
       "family": "SAMD10",
-      "source": "Microchip.SAMD10_DFP.2.7.81",
+      "source": "Microchip.SAMD10_DFP.2.8.213",
       "provenance": "pristine"
     },
     {
       "path": "SAMD10/ATSAMD10D14AS.svd",
       "device": "ATSAMD10D14AS",
       "family": "SAMD10",
-      "source": "Microchip.SAMD10_DFP.2.7.81",
+      "source": "Microchip.SAMD10_DFP.2.8.213",
       "provenance": "pristine"
     },
     {
       "path": "SAMD10/ATSAMD10D14AU.svd",
       "device": "ATSAMD10D14AU",
       "family": "SAMD10",
-      "source": "Microchip.SAMD10_DFP.2.7.81",
+      "source": "Microchip.SAMD10_DFP.2.8.213",
       "provenance": "pristine"
     },
     {
@@ -2840,238 +2840,238 @@
       "path": "SAMD21/ATSAMD21E15A.svd",
       "device": "ATSAMD21E15A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E16A.svd",
       "device": "ATSAMD21E16A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E17A.svd",
       "device": "ATSAMD21E17A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E18A.svd",
       "device": "ATSAMD21E18A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G15A.svd",
       "device": "ATSAMD21G15A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G16A.svd",
       "device": "ATSAMD21G16A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G17A.svd",
       "device": "ATSAMD21G17A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G17AU.svd",
       "device": "ATSAMD21G17AU",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G18A.svd",
       "device": "ATSAMD21G18A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G18AU.svd",
       "device": "ATSAMD21G18AU",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21J15A.svd",
       "device": "ATSAMD21J15A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21J16A.svd",
       "device": "ATSAMD21J16A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21J17A.svd",
       "device": "ATSAMD21J17A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21J18A.svd",
       "device": "ATSAMD21J18A",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E15B.svd",
       "device": "ATSAMD21E15B",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E15BU.svd",
       "device": "ATSAMD21E15BU",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E16B.svd",
       "device": "ATSAMD21E16B",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E16BU.svd",
       "device": "ATSAMD21E16BU",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G15B.svd",
       "device": "ATSAMD21G15B",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G16B.svd",
       "device": "ATSAMD21G16B",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21J15B.svd",
       "device": "ATSAMD21J15B",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21J16B.svd",
       "device": "ATSAMD21J16B",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E15CU.svd",
       "device": "ATSAMD21E15CU",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E16CU.svd",
       "device": "ATSAMD21E16CU",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E17D.svd",
       "device": "ATSAMD21E17D",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E17DU.svd",
       "device": "ATSAMD21E17DU",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G17D.svd",
       "device": "ATSAMD21G17D",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21J17D.svd",
       "device": "ATSAMD21J17D",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E15L.svd",
       "device": "ATSAMD21E15L",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E16L.svd",
       "device": "ATSAMD21E16L",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21E17L.svd",
       "device": "ATSAMD21E17L",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G15L.svd",
       "device": "ATSAMD21G15L",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G16L.svd",
       "device": "ATSAMD21G16L",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
       "path": "SAMD21/ATSAMD21G17L.svd",
       "device": "ATSAMD21G17L",
       "family": "SAMD21",
-      "source": "Microchip.SAMD21_DFP.3.8.270",
+      "source": "Microchip.SAMD21_DFP.3.9.287",
       "provenance": "pristine"
     },
     {
@@ -3141,63 +3141,63 @@
       "path": "SAMDA1/ATSAMDA1E14B.svd",
       "device": "ATSAMDA1E14B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1E15B.svd",
       "device": "ATSAMDA1E15B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1E16B.svd",
       "device": "ATSAMDA1E16B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1G14B.svd",
       "device": "ATSAMDA1G14B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1G15B.svd",
       "device": "ATSAMDA1G15B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1G16B.svd",
       "device": "ATSAMDA1G16B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1J14B.svd",
       "device": "ATSAMDA1J14B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1J15B.svd",
       "device": "ATSAMDA1J15B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
       "path": "SAMDA1/ATSAMDA1J16B.svd",
       "device": "ATSAMDA1J16B",
       "family": "SAMDA1",
-      "source": "Microchip.SAMDA1_DFP.2.8.196",
+      "source": "Microchip.SAMDA1_DFP.2.9.208",
       "provenance": "pristine"
     },
     {
@@ -3813,63 +3813,63 @@
       "path": "SAMR21/ATSAMR21E16A.svd",
       "device": "ATSAMR21E16A",
       "family": "SAMR21",
-      "source": "Microchip.SAMR21_DFP.2.1.155",
+      "source": "Microchip.SAMR21_DFP.2.2.179",
       "provenance": "pristine"
     },
     {
       "path": "SAMR21/ATSAMR21E17A.svd",
       "device": "ATSAMR21E17A",
       "family": "SAMR21",
-      "source": "Microchip.SAMR21_DFP.2.1.155",
+      "source": "Microchip.SAMR21_DFP.2.2.179",
       "provenance": "pristine"
     },
     {
       "path": "SAMR21/ATSAMR21E18A.svd",
       "device": "ATSAMR21E18A",
       "family": "SAMR21",
-      "source": "Microchip.SAMR21_DFP.2.1.155",
+      "source": "Microchip.SAMR21_DFP.2.2.179",
       "provenance": "pristine"
     },
     {
       "path": "SAMR21/ATSAMR21E19A.svd",
       "device": "ATSAMR21E19A",
       "family": "SAMR21",
-      "source": "Microchip.SAMR21_DFP.2.1.155",
+      "source": "Microchip.SAMR21_DFP.2.2.179",
       "provenance": "pristine"
     },
     {
       "path": "SAMR21/ATSAMR21G16A.svd",
       "device": "ATSAMR21G16A",
       "family": "SAMR21",
-      "source": "Microchip.SAMR21_DFP.2.1.155",
+      "source": "Microchip.SAMR21_DFP.2.2.179",
       "provenance": "pristine"
     },
     {
       "path": "SAMR21/ATSAMR21G17A.svd",
       "device": "ATSAMR21G17A",
       "family": "SAMR21",
-      "source": "Microchip.SAMR21_DFP.2.1.155",
+      "source": "Microchip.SAMR21_DFP.2.2.179",
       "provenance": "pristine"
     },
     {
       "path": "SAMR21/ATSAMR21G18A.svd",
       "device": "ATSAMR21G18A",
       "family": "SAMR21",
-      "source": "Microchip.SAMR21_DFP.2.1.155",
+      "source": "Microchip.SAMR21_DFP.2.2.179",
       "provenance": "pristine"
     },
     {
       "path": "SAMR30/ATSAMR30E18A.svd",
       "device": "ATSAMR30E18A",
       "family": "SAMR30",
-      "source": "Microchip.SAMR30_DFP.2.0.47",
+      "source": "Microchip.SAMR30_DFP.2.1.201",
       "provenance": "pristine"
     },
     {
       "path": "SAMR30/ATSAMR30G18A.svd",
       "device": "ATSAMR30G18A",
       "family": "SAMR30",
-      "source": "Microchip.SAMR30_DFP.2.0.47",
+      "source": "Microchip.SAMR30_DFP.2.1.201",
       "provenance": "pristine"
     },
     {
@@ -4044,69 +4044,69 @@
       "path": "SAMV71/ATSAMV71J19B.svd",
       "device": "ATSAMV71J19B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71J20B.svd",
       "device": "ATSAMV71J20B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71J21B.svd",
       "device": "ATSAMV71J21B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71N19B.svd",
       "device": "ATSAMV71N19B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71N20B.svd",
       "device": "ATSAMV71N20B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71N21B.svd",
       "device": "ATSAMV71N21B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71Q19B.svd",
       "device": "ATSAMV71Q19B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71Q20B.svd",
       "device": "ATSAMV71Q20B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     },
     {
       "path": "SAMV71/ATSAMV71Q21B.svd",
       "device": "ATSAMV71Q21B",
       "family": "SAMV71",
-      "source": "Microchip.SAMV71_DFP.4.13.257",
+      "source": "Microchip.SAMV71_DFP.4.14.274",
       "provenance": "pristine"
     }
   ],
   "stats": {
     "total_files": 518,
-    "total_bytes": 1015579852
+    "total_bytes": 1020547694
   },
   "issues": []
 }
