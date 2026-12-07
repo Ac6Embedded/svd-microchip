@@ -17,8 +17,8 @@ Copyright (c) 2026 Microchip Technology Inc.
  limitations under the License.
 -->
 <device xmlns:xs="http://www.w3.org/2001/XMLSchema-instance"
-         schemaVersion="1.3"
-         xs:noNamespaceSchemaLocation="CMSIS-SVD.xsd">
+        schemaVersion="1.3"
+        xs:noNamespaceSchemaLocation="CMSIS-SVD.xsd">
    <vendor>Microchip Technology</vendor>
    <vendorID>MCHP</vendorID>
    <name>PIC32CX1025SG41100</name>
@@ -1283,57 +1283,57 @@ limitations under the License.
                      <enumeratedValues>
                         <name>SAMPLENUMSelect</name>
                         <enumeratedValue>
-                           <name>1</name>
+                           <name>SAMPLENUM_1</name>
                            <description>1 sample</description>
                            <value>0x0</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>2</name>
+                           <name>SAMPLENUM_2</name>
                            <description>2 samples</description>
                            <value>0x1</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>4</name>
+                           <name>SAMPLENUM_4</name>
                            <description>4 samples</description>
                            <value>0x2</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>8</name>
+                           <name>SAMPLENUM_8</name>
                            <description>8 samples</description>
                            <value>0x3</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>16</name>
+                           <name>SAMPLENUM_16</name>
                            <description>16 samples</description>
                            <value>0x4</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>32</name>
+                           <name>SAMPLENUM_32</name>
                            <description>32 samples</description>
                            <value>0x5</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>64</name>
+                           <name>SAMPLENUM_64</name>
                            <description>64 samples</description>
                            <value>0x6</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>128</name>
+                           <name>SAMPLENUM_128</name>
                            <description>128 samples</description>
                            <value>0x7</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>256</name>
+                           <name>SAMPLENUM_256</name>
                            <description>256 samples</description>
                            <value>0x8</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>512</name>
+                           <name>SAMPLENUM_512</name>
                            <description>512 samples</description>
                            <value>0x9</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>1024</name>
+                           <name>SAMPLENUM_1024</name>
                            <description>1024 samples</description>
                            <value>0xA</value>
                         </enumeratedValue>
@@ -9608,6 +9608,16 @@ limitations under the License.
                            <description>1 MB Flash / 256 KB SRAM / 100-pin</description>
                            <value>0x1</value>
                         </enumeratedValue>
+                        <enumeratedValue>
+                           <name>1MB_256KB_64PIN</name>
+                           <description>1 MB Flash / 256 KB SRAM / 64-pin</description>
+                           <value>0x2</value>
+                        </enumeratedValue>
+                        <enumeratedValue>
+                           <name>1MB_256KB_80PIN</name>
+                           <description>1 MB Flash / 256 KB SRAM / 80-pin</description>
+                           <value>0x3</value>
+                        </enumeratedValue>
                      </enumeratedValues>
                   </field>
                   <field>
@@ -9660,7 +9670,7 @@ limitations under the License.
                      <enumeratedValues>
                         <name>FAMILYSelect</name>
                         <enumeratedValue>
-                           <name>1</name>
+                           <name>FAMILY_1</name>
                            <description>PIC32CX Advanced Feature Set Microcontrollers</description>
                            <value>3</value>
                         </enumeratedValue>
@@ -15665,22 +15675,22 @@ limitations under the License.
                      <enumeratedValues>
                         <name>SLOTSIZESelect</name>
                         <enumeratedValue>
-                           <name>8</name>
+                           <name>SLOTSIZE_8</name>
                            <description>8-bit Slot for Clock Unit n</description>
                            <value>0x0</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>16</name>
+                           <name>SLOTSIZE_16</name>
                            <description>16-bit Slot for Clock Unit n</description>
                            <value>0x1</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>24</name>
+                           <name>SLOTSIZE_24</name>
                            <description>24-bit Slot for Clock Unit n</description>
                            <value>0x2</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>32</name>
+                           <name>SLOTSIZE_32</name>
                            <description>32-bit Slot for Clock Unit n</description>
                            <value>0x3</value>
                         </enumeratedValue>
@@ -16171,27 +16181,27 @@ limitations under the License.
                      <enumeratedValues>
                         <name>DATASIZESelect</name>
                         <enumeratedValue>
-                           <name>32</name>
+                           <name>DATASIZE_32</name>
                            <description>32 bits</description>
                            <value>0x0</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>24</name>
+                           <name>DATASIZE_24</name>
                            <description>24 bits</description>
                            <value>0x1</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>20</name>
+                           <name>DATASIZE_20</name>
                            <description>20 bits</description>
                            <value>0x2</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>18</name>
+                           <name>DATASIZE_18</name>
                            <description>18 bits</description>
                            <value>0x3</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>16</name>
+                           <name>DATASIZE_16</name>
                            <description>16 bits</description>
                            <value>0x4</value>
                         </enumeratedValue>
@@ -16201,7 +16211,7 @@ limitations under the License.
                            <value>0x5</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>8</name>
+                           <name>DATASIZE_8</name>
                            <description>8 bits</description>
                            <value>0x6</value>
                         </enumeratedValue>
@@ -16464,27 +16474,27 @@ limitations under the License.
                      <enumeratedValues>
                         <name>DATASIZESelect</name>
                         <enumeratedValue>
-                           <name>32</name>
+                           <name>DATASIZE_32</name>
                            <description>32 bits</description>
                            <value>0x0</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>24</name>
+                           <name>DATASIZE_24</name>
                            <description>24 bits</description>
                            <value>0x1</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>20</name>
+                           <name>DATASIZE_20</name>
                            <description>20 bits</description>
                            <value>0x2</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>18</name>
+                           <name>DATASIZE_18</name>
                            <description>18 bits</description>
                            <value>0x3</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>16</name>
+                           <name>DATASIZE_16</name>
                            <description>16 bits</description>
                            <value>0x4</value>
                         </enumeratedValue>
@@ -16494,7 +16504,7 @@ limitations under the License.
                            <value>0x5</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>8</name>
+                           <name>DATASIZE_8</name>
                            <description>8 bits</description>
                            <value>0x6</value>
                         </enumeratedValue>
@@ -17658,42 +17668,42 @@ limitations under the License.
                      <enumeratedValues>
                         <name>PSZSelect</name>
                         <enumeratedValue>
-                           <name>8</name>
+                           <name>PSZ_8</name>
                            <description>8 bytes</description>
                            <value>0x0</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>16</name>
+                           <name>PSZ_16</name>
                            <description>16 bytes</description>
                            <value>0x1</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>32</name>
+                           <name>PSZ_32</name>
                            <description>32 bytes</description>
                            <value>0x2</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>64</name>
+                           <name>PSZ_64</name>
                            <description>64 bytes</description>
                            <value>0x3</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>128</name>
+                           <name>PSZ_128</name>
                            <description>128 bytes</description>
                            <value>0x4</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>256</name>
+                           <name>PSZ_256</name>
                            <description>256 bytes</description>
                            <value>0x5</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>512</name>
+                           <name>PSZ_512</name>
                            <description>512 bytes</description>
                            <value>0x6</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>1024</name>
+                           <name>PSZ_1024</name>
                            <description>1024 bytes</description>
                            <value>0x7</value>
                         </enumeratedValue>
@@ -18002,82 +18012,82 @@ limitations under the License.
                      <enumeratedValues>
                         <name>BOOTPROTSelect</name>
                         <enumeratedValue>
-                           <name>0</name>
+                           <name>BOOTPROT_0</name>
                            <description>0 kbytes</description>
                            <value>0xF</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>8</name>
+                           <name>BOOTPROT_8</name>
                            <description>8 kbytes</description>
                            <value>0xE</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>16</name>
+                           <name>BOOTPROT_16</name>
                            <description>16 kbytes</description>
                            <value>0xD</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>24</name>
+                           <name>BOOTPROT_24</name>
                            <description>24 kbytes</description>
                            <value>0xC</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>32</name>
+                           <name>BOOTPROT_32</name>
                            <description>32 kbytes</description>
                            <value>0xB</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>40</name>
+                           <name>BOOTPROT_40</name>
                            <description>40 kbytes</description>
                            <value>0xA</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>48</name>
+                           <name>BOOTPROT_48</name>
                            <description>48 kbytes</description>
                            <value>0x9</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>56</name>
+                           <name>BOOTPROT_56</name>
                            <description>56 kbytes</description>
                            <value>0x8</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>64</name>
+                           <name>BOOTPROT_64</name>
                            <description>64 kbytes</description>
                            <value>0x7</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>72</name>
+                           <name>BOOTPROT_72</name>
                            <description>72 kbytes</description>
                            <value>0x6</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>80</name>
+                           <name>BOOTPROT_80</name>
                            <description>80 kbytes</description>
                            <value>0x5</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>88</name>
+                           <name>BOOTPROT_88</name>
                            <description>88 kbytes</description>
                            <value>0x4</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>96</name>
+                           <name>BOOTPROT_96</name>
                            <description>96 kbytes</description>
                            <value>0x3</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>104</name>
+                           <name>BOOTPROT_104</name>
                            <description>104 kbytes</description>
                            <value>0x2</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>112</name>
+                           <name>BOOTPROT_112</name>
                            <description>112 kbytes</description>
                            <value>0x1</value>
                         </enumeratedValue>
                         <enumeratedValue>
-                           <name>120</name>
+                           <name>BOOTPROT_120</name>
                            <description>120 kbytes</description>
                            <value>0x0</value>
                         </enumeratedValue>
@@ -31737,7 +31747,7 @@ limitations under the License.
                      <enumeratedValues>
                         <name>MAXBLKLSelect</name>
                         <enumeratedValue>
-                           <name>512</name>
+                           <name>MAXBLKL_512</name>
                            <description>512 bytes</description>
                            <value>0</value>
                         </enumeratedValue>

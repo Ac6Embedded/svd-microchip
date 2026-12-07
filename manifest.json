@@ -1,6 +1,6 @@
 {
   "vendor": "Microchip",
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "index": "https://packs.download.microchip.com/index.idx",
   "sources": [
     {
@@ -21,10 +21,10 @@
     },
     {
       "name": "Microchip.PIC32CM-GC00_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.PIC32CM-GC00_DFP.1.0.27.atpack",
-      "version": "1.0.27",
+      "url": "https://packs.download.microchip.com/Microchip.PIC32CM-GC00_DFP.1.1.84.atpack",
+      "version": "1.1.84",
       "license": "Apache-2.0",
-      "license_file": null,
+      "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 3
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "name": "Microchip.PIC32CX-SG41_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.PIC32CX-SG41_DFP.1.6.172.atpack",
-      "version": "1.6.172",
+      "url": "https://packs.download.microchip.com/Microchip.PIC32CX-SG41_DFP.1.7.195.atpack",
+      "version": "1.7.195",
       "license": "Apache-2.0",
       "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 4
@@ -782,21 +782,21 @@
       "path": "PIC32CM_GC00/PIC32CM5112GC00048.svd",
       "device": "PIC32CM5112GC00048",
       "family": "PIC32CM_GC00",
-      "source": "Microchip.PIC32CM-GC00_DFP.1.0.27",
+      "source": "Microchip.PIC32CM-GC00_DFP.1.1.84",
       "provenance": "pristine"
     },
     {
       "path": "PIC32CM_GC00/PIC32CM5112GC00064.svd",
       "device": "PIC32CM5112GC00064",
       "family": "PIC32CM_GC00",
-      "source": "Microchip.PIC32CM-GC00_DFP.1.0.27",
+      "source": "Microchip.PIC32CM-GC00_DFP.1.1.84",
       "provenance": "pristine"
     },
     {
       "path": "PIC32CM_GC00/PIC32CM5112GC00100.svd",
       "device": "PIC32CM5112GC00100",
       "family": "PIC32CM_GC00",
-      "source": "Microchip.PIC32CM-GC00_DFP.1.0.27",
+      "source": "Microchip.PIC32CM-GC00_DFP.1.1.84",
       "provenance": "pristine"
     },
     {
@@ -1566,28 +1566,28 @@
       "path": "PIC32CX_SG41/PIC32CX1025SG41064.svd",
       "device": "PIC32CX1025SG41064",
       "family": "PIC32CX_SG41",
-      "source": "Microchip.PIC32CX-SG41_DFP.1.6.172",
+      "source": "Microchip.PIC32CX-SG41_DFP.1.7.195",
       "provenance": "pristine"
     },
     {
       "path": "PIC32CX_SG41/PIC32CX1025SG41080.svd",
       "device": "PIC32CX1025SG41080",
       "family": "PIC32CX_SG41",
-      "source": "Microchip.PIC32CX-SG41_DFP.1.6.172",
+      "source": "Microchip.PIC32CX-SG41_DFP.1.7.195",
       "provenance": "pristine"
     },
     {
       "path": "PIC32CX_SG41/PIC32CX1025SG41100.svd",
       "device": "PIC32CX1025SG41100",
       "family": "PIC32CX_SG41",
-      "source": "Microchip.PIC32CX-SG41_DFP.1.6.172",
+      "source": "Microchip.PIC32CX-SG41_DFP.1.7.195",
       "provenance": "pristine"
     },
     {
       "path": "PIC32CX_SG41/PIC32CX1025SG41128.svd",
       "device": "PIC32CX1025SG41128",
       "family": "PIC32CX_SG41",
-      "source": "Microchip.PIC32CX-SG41_DFP.1.6.172",
+      "source": "Microchip.PIC32CX-SG41_DFP.1.7.195",
       "provenance": "pristine"
     },
     {
@@ -4106,7 +4106,7 @@
   ],
   "stats": {
     "total_files": 518,
-    "total_bytes": 1020547694
+    "total_bytes": 1020602670
   },
   "issues": []
 }
