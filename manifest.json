@@ -1,6 +1,6 @@
 {
   "vendor": "Microchip",
-  "generated": "2026-12-07",
+  "generated": "2026-12-14",
   "index": "https://packs.download.microchip.com/index.idx",
   "sources": [
     {
@@ -253,8 +253,8 @@
     },
     {
       "name": "Microchip.SAMD09_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMD09_DFP.2.6.271.atpack",
-      "version": "2.6.271",
+      "url": "https://packs.download.microchip.com/Microchip.SAMD09_DFP.2.7.281.atpack",
+      "version": "2.7.281",
       "license": "Apache-2.0",
       "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 2
@@ -333,8 +333,8 @@
     },
     {
       "name": "Microchip.SAME70_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAME70_DFP.4.13.292.atpack",
-      "version": "4.13.292",
+      "url": "https://packs.download.microchip.com/Microchip.SAME70_DFP.4.14.307.atpack",
+      "version": "4.14.307",
       "license": "Apache-2.0",
       "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 9
@@ -445,8 +445,8 @@
     },
     {
       "name": "Microchip.SAMS70_DFP",
-      "url": "https://packs.download.microchip.com/Microchip.SAMS70_DFP.4.12.234.atpack",
-      "version": "4.12.234",
+      "url": "https://packs.download.microchip.com/Microchip.SAMS70_DFP.4.13.247.atpack",
+      "version": "4.13.247",
       "license": "Apache-2.0",
       "license_file": "PIC32CK-SG_DFP-LICENSE.txt",
       "files": 9
@@ -2553,14 +2553,14 @@
       "path": "SAMD09/ATSAMD09C13A.svd",
       "device": "ATSAMD09C13A",
       "family": "SAMD09",
-      "source": "Microchip.SAMD09_DFP.2.6.271",
+      "source": "Microchip.SAMD09_DFP.2.7.281",
       "provenance": "pristine"
     },
     {
       "path": "SAMD09/ATSAMD09D14A.svd",
       "device": "ATSAMD09D14A",
       "family": "SAMD09",
-      "source": "Microchip.SAMD09_DFP.2.6.271",
+      "source": "Microchip.SAMD09_DFP.2.7.281",
       "provenance": "pristine"
     },
     {
@@ -3316,63 +3316,63 @@
       "path": "SAME70/ATSAME70J19B.svd",
       "device": "ATSAME70J19B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70J20B.svd",
       "device": "ATSAME70J20B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70J21B.svd",
       "device": "ATSAME70J21B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70N19B.svd",
       "device": "ATSAME70N19B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70N20B.svd",
       "device": "ATSAME70N20B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70N21B.svd",
       "device": "ATSAME70N21B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70Q19B.svd",
       "device": "ATSAME70Q19B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70Q20B.svd",
       "device": "ATSAME70Q20B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
       "path": "SAME70/ATSAME70Q21B.svd",
       "device": "ATSAME70Q21B",
       "family": "SAME70",
-      "source": "Microchip.SAME70_DFP.4.13.292",
+      "source": "Microchip.SAME70_DFP.4.14.307",
       "provenance": "pristine"
     },
     {
@@ -3932,63 +3932,63 @@
       "path": "SAMS70/ATSAMS70J19B.svd",
       "device": "ATSAMS70J19B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70J20B.svd",
       "device": "ATSAMS70J20B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70J21B.svd",
       "device": "ATSAMS70J21B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70N19B.svd",
       "device": "ATSAMS70N19B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70N20B.svd",
       "device": "ATSAMS70N20B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70N21B.svd",
       "device": "ATSAMS70N21B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70Q19B.svd",
       "device": "ATSAMS70Q19B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70Q20B.svd",
       "device": "ATSAMS70Q20B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
       "path": "SAMS70/ATSAMS70Q21B.svd",
       "device": "ATSAMS70Q21B",
       "family": "SAMS70",
-      "source": "Microchip.SAMS70_DFP.4.12.234",
+      "source": "Microchip.SAMS70_DFP.4.13.247",
       "provenance": "pristine"
     },
     {
@@ -4106,7 +4106,7 @@
   ],
   "stats": {
     "total_files": 518,
-    "total_bytes": 1020602670
+    "total_bytes": 1021298666
   },
   "issues": []
 }
